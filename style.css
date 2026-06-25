@@ -1,0 +1,118 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #ffffff;
+    color: #536179;
+}
+
+/* Halaman Login & Register */
+.login-body {
+    background: linear-gradient(135deg, #e0e7ff 0%, #f3e8ff 100%);
+    height: 100vh;
+}
+.login-card {
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.05);
+}
+
+/* Navigasi Header Gradasi */
+.navbar-custom {
+    background: linear-gradient(135deg, #80423f 0%, #6366f1 100%) !important;
+    box-shadow: 0 4px 12px rgba(79, 70, 229, 0.15);
+    padding: 15px 0;
+}
+
+/* Kartu / Card Box */
+.card {
+    border: none !important;
+    border-radius: 16px !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.02);
+    transition: all 0.3s ease;
+}
+.card:hover {
+    box-shadow: 0 15px 35px rgba(79, 70, 229, 0.06);
+}
+
+/* Elemen Input Form */
+.form-control, .form-select {
+    border-radius: 10px !important;
+    padding: 10px 14px !important;
+    border: 1.5px solid #e2e8f0 !important;
+    background-color: #f8fafc !important;
+    transition: all 0.2s ease !important;
+}
+.form-control:focus, .form-select:focus {
+    background-color: #ffffff !important;
+    border-color: #80423f !important;
+    box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.15) !important;
+}
+
+/* Tombol / Buttons */
+.btn {
+    border-radius: 10px !important;
+    padding: 10px 20px !important;
+    font-weight: 500 !important;
+    transition: all 0.2s ease-in-out !important;
+}
+.btn-primary {
+    background: linear-gradient(135deg, #80423f 0%, #6366f1 100%) !important;
+    border: none !important;
+}
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(79, 70, 229, 0.3);
+}
+.btn-success {
+    background: linear-gradient(135deg, #80423f 0%, #6366f1 100%) !important;
+    border: none !important;
+}
+.btn-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(149, 90, 90, 0.3);
+}
+
+/* List Item Tugas */
+.list-group-item {
+    border: 1px solid #f1f5f9 !important;
+    border-radius: 14px !important;
+    margin-bottom: 12px !important;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.01);
+    background-color: #fff !important;
+    padding: 16px 20px !important;
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1) !important;
+    border-left: 5px solid #6366f1 !important;
+}
+.list-group-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 20px rgba(0, 0, 0, 0.05);
+}
+
+/* Gaya Khusus Tugas Selesai */
+.list-group-item.task-done {
+    background-color: #f8fafc !important;
+    border-left: 5px solid #b9a510 !important;
+    opacity: 0.7;
+}
+
+.badge-cate {
+    background-color: rgba(99, 102, 241, 0.1);
+    color: #4f46e5;
+    font-weight: 500;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 0.8rem;
+}
+
+/* Kustomisasi scrollbar halus untuk container kategori capsule */
+.custom-scroll::-webkit-scrollbar {
+    width: 4px;
+}
+.custom-scroll::-webkit-scrollbar-track {
+    background: transparent;
+}
+.custom-scroll::-webkit-scrollbar-thumb {
+    background-color: #cbd5e1;
+    border-radius: 10px;
+}
