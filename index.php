@@ -20,7 +20,7 @@ if(isset($_SESSION['id_user'])) {
         <div class="col-md-5">
             <div class="card login-card p-4">
                 <div class="card-body">
-                    <h4 class="text-center mb-4 fw-bold text-primary">To-Do List System</h4>
+                    <h4 class="text-center mb-4 fw-bold text-primary">To-Do List</h4>
                     
                     <?php if(isset($_GET['pesan'])): ?>
                         <div class="alert alert-info py-2 small text-center"><?= htmlspecialchars($_GET['pesan']) ?></div>
